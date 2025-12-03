@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    color: #333;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    padding-bottom: 15px;
+}
+
+.container {
+    margin-top: 20px;
+}
+
+.title {
+    color: #e6b8ee;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.description {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
